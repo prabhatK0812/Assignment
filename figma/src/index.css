@@ -1,0 +1,27 @@
+
+@import "tailwindcss";
+
+
+
+
+
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body {
+  background: radial-gradient(circle at 30% 30%, #1b1e26, #0f1117);
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+
+
+
+
+
